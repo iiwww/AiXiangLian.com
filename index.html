@@ -159,6 +159,7 @@ h1 .l2{display:block}
 .sw .d2{background:linear-gradient(135deg,#55585F,#111216)}
 .sw .d3{background:linear-gradient(135deg,#FFFFFF,#B6BFCC)}
 .sw .d4{background:linear-gradient(135deg,#F4D0BF,#A76F5C)}
+.sw .d5{background:linear-gradient(135deg,#FFB8D6,#FFD97A)}
 .hero-fallback{
   position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2;
   display:none;opacity:.92;
@@ -504,7 +505,8 @@ h1 .l2{display:block}
       <canvas id="c3d"></canvas>
       <img class="hero-fallback" id="fb" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W8zdbYC0yonKOaxZ6NlcbLkvnVg" alt="AI 项链 · 香槟金吊坠与黑色陶瓷面">
       <div class="styles" id="styles" role="group" aria-label="项链样式">
-        <button class="sw on" data-s="champagne" type="button" aria-label="香槟金"><i class="dot d1"></i><span>香槟金</span></button>
+        <button class="sw on" data-s="cartoon" type="button" aria-label="卡通款"><i class="dot d5"></i><span>卡通款</span></button>
+        <button class="sw" data-s="champagne" type="button" aria-label="香槟金"><i class="dot d1"></i><span>香槟金</span></button>
         <button class="sw" data-s="onyx" type="button" aria-label="曜黑"><i class="dot d2"></i><span>曜黑</span></button>
         <button class="sw" data-s="platinum" type="button" aria-label="铂金"><i class="dot d3"></i><span>铂金</span></button>
         <button class="sw" data-s="rose" type="button" aria-label="玫瑰金"><i class="dot d4"></i><span>玫瑰金</span></button>
@@ -963,8 +965,9 @@ try {
   });
   const glowMat = new THREE.MeshBasicMaterial({ color: 0xFFD9A0, transparent: true, opacity: 0.95 });
 
-  /* ---------- 四种样式：一键切换 ---------- */
+  /* ---------- 五种样式：一键切换（卡通款为默认） ---------- */
   const PALETTES = {
+    cartoon:   { body: [0xFF9EC7, 0, 0.55], metal: [0xFFD97A, 0, 0.50], face: [0xFFF1F7, 0, 0.60], glow: 0xFFD1E8, css: 'rgba(255,170,200,.18)', toon: true },
     champagne: { body: [0xC7A164, 1, 0.26], metal: [0xD9B87C, 1, 0.16], face: [0x07070A, 0.25, 0.32], glow: 0xFFD9A0, css: 'rgba(201,169,106,.20)' },
     onyx:      { body: [0x212329, 0.90, 0.36], metal: [0x3B3E45, 0.96, 0.24], face: [0xE2BE80, 0.98, 0.16], glow: 0xFFD9A0, css: 'rgba(200,190,170,.15)' },
     platinum:  { body: [0xD5D9DF, 1, 0.20], metal: [0xEDF0F4, 1, 0.13], face: [0x0A0A0C, 0.25, 0.32], glow: 0xDCE9FF, css: 'rgba(196,210,238,.17)' },
@@ -972,7 +975,8 @@ try {
   };
   const stageEl = document.getElementById('stage');
   const stylesEl = document.getElementById('styles');
-  const tgt = { body: new THREE.Color(0xC7A164), metal: new THREE.Color(0xD9B87C), face: new THREE.Color(0x07070A), glow: new THREE.Color(0xFFD9A0), bm: 1, br: 0.26, mm: 1, mr: 0.16, fm: 0.25, fr: 0.32 };
+  const chainMats = [];
+  const tgt = { body: new THREE.Color(0xFF9EC7), metal: new THREE.Color(0xFFD97A), face: new THREE.Color(0xFFF1F7), glow: new THREE.Color(0xFFD1E8), bm: 0, br: 0.55, mm: 0, mr: 0.50, fm: 0, fr: 0.60, toon: true };
   const cur = { body: tgt.body.clone(), metal: tgt.metal.clone(), face: tgt.face.clone(), glow: tgt.glow.clone() };
 
   function applyStyle(name) {
@@ -982,6 +986,28 @@ try {
     tgt.metal.setHex(p.metal[0]); tgt.mm = p.metal[1]; tgt.mr = p.metal[2];
     tgt.face.setHex(p.face[0]); tgt.fm = p.face[1]; tgt.fr = p.face[2];
     tgt.glow.setHex(p.glow);
+    tgt.toon = !!p.toon;
+
+    // 卡通款：扁平着色、哑光、微自发光；写实款：恢复金属高光
+    const toon = tgt.toon;
+    const mats = [gold, goldPolished, ceramic];
+    mats.forEach(function (m) {
+      m.flatShading = toon;
+      m.emissiveIntensity = toon ? 0.18 : 0;
+      m.needsUpdate = true;
+    });
+    gold.emissive.setHex(p.body[0]);
+    goldPolished.emissive.setHex(p.metal[0]);
+    ceramic.emissive.setHex(p.face[0]);
+    for (let i = 0; i < chainMats.length; i++) {
+      const cm = chainMats[i];
+      cm.flatShading = toon;
+      cm.metalness = tgt.mm; cm.roughness = tgt.mr;
+      cm.emissive.setHex(p.metal[0]);
+      cm.emissiveIntensity = toon ? 0.18 : 0;
+      cm.needsUpdate = true;
+    }
+
     if (stageEl) stageEl.style.setProperty('--glowColor', p.css);
     if (stylesEl) {
       const bs = stylesEl.querySelectorAll('.sw');
@@ -997,7 +1023,7 @@ try {
       if (btn) applyStyle(btn.getAttribute('data-s'));
     });
   }
-  applyStyle('champagne');
+  applyStyle('cartoon');
 
   /* ---------- 链身：珠链 ---------- */
   const curve = new THREE.CatmullRomCurve3([
@@ -1021,7 +1047,6 @@ try {
   const PER = BEADS / SEGS;
   const beadGeo = new THREE.SphereGeometry(0.031, 10, 8);
   const dummy = new THREE.Object3D();
-  const chainMats = [];
   const chainGroup = new THREE.Group();
   for (let s = 0; s < SEGS; s++) {
     const mat = goldPolished.clone();
