@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 项链 · AiXiangLian.com｜可佩戴的关系入口</title>
+<meta name="description" content="AI 项链 AiXiangLian.com：一条 28 克的项链，佩戴者的第二大脑，送礼者的关系凭证。只做记、找、送三件事，用品类域名换入口，用关系参照系换估值。">
+<meta property="og:title" content="AI 项链 · AiXiangLian.com｜别的 AI 记住你，我们的 AI 记住你们">
+<meta property="og:description" content="不做录音、不做翻译、不做陪聊。只做记、找、送。用品类域名换入口，用关系参照系换估值。">
+<meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W8zdbYC0yonKOaxZ6NlcbLkvnVg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fastly.jsdelivr.net">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap">
+<style>
+/* ========== 基础 ========== */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#07070A;
+  --ink-2:#0B0B0F;
+  --gold:#C9A96A;
+  --gold-lt:#EBD6A9;
+  --gold-dk:#8A6F3E;
+  --paper:#F2EDE4;
+  --paper-2:#E5DCCB;
+  --cream:#F4F1EA;
+  --muted:rgba(244,241,234,.56);
+  --muted-2:rgba(244,241,234,.34);
+  --line:rgba(201,169,106,.2);
+  --serif:'Noto Serif SC',"Songti SC",SimSun,serif;
+  --sans:'Noto Sans SC',-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  --num:'Cormorant Garamond',Georgia,serif;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  font-weight:400;line-height:1.8;letter-spacing:.01em;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+::selection{background:rgba(201,169,106,.28);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+/* ========== 导航 ========== */
+.nav{
+  position:sticky;top:0;z-index:80;
+  background:rgba(7,7,10,.74);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{
+  max-width:1280px;margin:0 auto;height:62px;padding:0 clamp(18px,4.5vw,52px);
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo .mark{
+  width:22px;height:22px;border:1px solid var(--gold);border-radius:50%;
+  display:grid;place-items:center;flex:none;
+}
+.logo .mark i{display:block;width:6px;height:6px;border-radius:50%;background:var(--gold-lt);box-shadow:0 0 8px var(--gold)}
+.logo .name{font-size:12px;letter-spacing:.34em;color:var(--cream);font-weight:500}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px)}
+.nav-links a{font-size:12.5px;color:rgba(244,241,234,.62);letter-spacing:.08em;transition:color .3s;white-space:nowrap}
+.nav-links a:hover{color:var(--gold-lt)}
+.nav-cta{
+  font-size:12px;letter-spacing:.16em;padding:9px 18px;border:1px solid rgba(201,169,106,.5);
+  color:var(--gold-lt);white-space:nowrap;transition:.35s;
+}
+.nav-cta:hover{background:var(--gold);color:#0A0A0C;border-color:var(--gold)}
+.bar{position:absolute;left:0;bottom:-1px;height:1px;width:0;background:linear-gradient(90deg,var(--gold-dk),var(--gold-lt));opacity:.9}
+
+/* ========== 通用 ========== */
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(18px,4.5vw,52px)}
+.sec{position:relative;scroll-margin-top:76px;padding:clamp(64px,8vw,124px) 0}
+.sec-head{display:flex;flex-direction:column;gap:20px;margin-bottom:clamp(34px,4.6vw,62px);position:relative;z-index:2}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:10.5px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;font-weight:500}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);flex:none}
+h2{
+  font-family:var(--serif);font-weight:900;font-size:clamp(28px,4.1vw,54px);
+  line-height:1.22;letter-spacing:-.015em;margin:0;color:var(--cream);
+}
+.lead{
+  font-size:clamp(14.5px,1.25vw,17px);color:var(--muted);max-width:62ch;margin:0;line-height:1.9;
+}
+.sec-num{
+  position:absolute;top:clamp(36px,5vw,70px);right:clamp(18px,4.5vw,52px);
+  font-family:var(--num);font-size:clamp(56px,8vw,116px);line-height:1;
+  color:rgba(201,169,106,.09);pointer-events:none;z-index:1;letter-spacing:.02em;
+}
+.gold-text{
+  background:linear-gradient(175deg,#F7EACA 6%,#D9BE8C 44%,#B08E55 78%,#8E7247 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hr{height:1px;background:var(--line);border:0;margin:0}
+
+/* 入场动效 */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .95s cubic-bezier(.2,.7,.25,1),transform .95s cubic-bezier(.2,.7,.25,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+/* ========== HERO ========== */
+.hero{
+  position:relative;min-height:calc(100svh - 62px);display:flex;align-items:center;
+  padding:clamp(28px,5vh,60px) 0 clamp(34px,5vh,64px);overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(60% 55% at 78% 42%, rgba(201,169,106,.13), transparent 68%),
+    radial-gradient(50% 45% at 8% 92%, rgba(120,96,60,.12), transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(20px,3.4vw,56px);align-items:center;position:relative;z-index:2}
+.hero-copy{display:flex;flex-direction:column;gap:clamp(18px,2.4vw,30px);max-width:620px}
+.h-kicker{display:flex;align-items:center;gap:12px;font-size:10.5px;letter-spacing:.26em;color:var(--gold);text-transform:uppercase}
+.h-kicker::before{content:"";width:30px;height:1px;background:var(--gold)}
+h1{
+  font-family:var(--serif);font-weight:900;margin:0;
+  font-size:clamp(34px,4.5vw,62px);line-height:1.16;letter-spacing:-.022em;
+}
+h1 .l2{display:block}
+.h-sub{font-size:clamp(14px,1.22vw,16.5px);line-height:1.95;color:var(--muted);margin:0;max-width:36em}
+.h-stats{display:flex;flex-wrap:wrap;gap:clamp(20px,3.4vw,46px);padding-top:6px}
+.h-stat{display:flex;flex-direction:column;gap:3px}
+.h-stat .v{font-family:var(--num);font-size:clamp(26px,3vw,36px);line-height:1;color:var(--gold-lt);letter-spacing:.02em}
+.h-stat .k{font-size:10px;letter-spacing:.2em;color:var(--muted-2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;padding:13px 26px;font-size:13px;letter-spacing:.14em;
+  border:1px solid rgba(201,169,106,.5);color:var(--gold-lt);transition:.4s;background:transparent;cursor:pointer;font-family:var(--sans);
+}
+.btn:hover{background:rgba(201,169,106,.14);border-color:var(--gold)}
+.btn.solid{background:linear-gradient(100deg,#D9BE8C,#B08E55);color:#141210;border-color:transparent;font-weight:500}
+.btn.solid:hover{filter:brightness(1.08)}
+.btn .ar{font-family:var(--num);font-size:16px;line-height:1}
+
+/* 3D 舞台 */
+.stage{
+  position:relative;width:100%;aspect-ratio:.84;max-height:min(74vh,760px);
+  touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;
+  display:flex;align-items:center;justify-content:center;
+}
+.stage.grabbing{cursor:grabbing}
+#c3d{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:3}
+.stage .halo{
+  position:absolute;left:50%;top:50%;width:92%;aspect-ratio:1;transform:translate(-50%,-50%);
+  border:1px solid rgba(201,169,106,.13);border-radius:50%;pointer-events:none;z-index:1;
+}
+.stage .halo::after{
+  content:"";position:absolute;inset:9%;border:1px solid rgba(201,169,106,.07);border-radius:50%;
+}
+.stage .glow{
+  position:absolute;left:50%;top:56%;width:66%;aspect-ratio:1;transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(201,169,106,.2),rgba(201,169,106,.05) 45%,transparent 70%);
+  filter:blur(6px);pointer-events:none;z-index:0;
+}
+.hero-fallback{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2;
+  display:none;opacity:.92;
+  mask-image:radial-gradient(circle at 50% 46%,#000 48%,transparent 72%);
+  -webkit-mask-image:radial-gradient(circle at 50% 46%,#000 48%,transparent 72%);
+}
+.hint{
+  position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);z-index:5;
+  display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.24em;color:var(--muted-2);
+  transition:opacity .6s;white-space:nowrap;
+}
+.hint .dot{width:5px;height:5px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+.hint.hide{opacity:0}
+.badge360{
+  position:absolute;right:2%;top:6%;z-index:5;font-family:var(--num);font-size:11px;letter-spacing:.18em;
+  color:var(--muted-2);border:1px solid rgba(201,169,106,.22);padding:5px 9px;border-radius:50px;
+}
+.scroll-cue{
+  position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:6;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+}
+.scroll-cue .ln{width:1px;height:34px;background:linear-gradient(180deg,transparent,var(--gold));opacity:.6}
+.scroll-cue .tx{font-size:9px;letter-spacing:.3em;color:var(--muted-2)}
+
+/* ========== 斜体跑马灯 ========== */
+.marq{
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:20px 0;overflow:hidden;background:rgba(201,169,106,.03);
+}
+.marq-track{display:flex;width:max-content;animation:marq 68s linear infinite}
+.marq:hover .marq-track{animation-play-state:paused}
+.marq-seq{display:flex;align-items:center;flex:none}
+.marq-seq span{
+  font-family:var(--serif);font-size:clamp(15px,1.5vw,19px);color:rgba(244,241,234,.72);
+  white-space:nowrap;padding:0 8px;letter-spacing:.04em;font-weight:600;
+}
+.marq-seq i{font-style:normal;color:var(--gold);padding:0 16px;font-size:12px}
+@keyframes marq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* ========== 90 秒 ========== */
+.s90{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.s90-item{background:var(--ink-2);padding:clamp(22px,2.6vw,34px);display:flex;flex-direction:column;gap:12px;transition:background .45s}
+.s90-item:hover{background:#111116}
+.s90-item .n{font-family:var(--num);font-size:13px;letter-spacing:.2em;color:var(--gold)}
+.s90-item .t{font-family:var(--serif);font-size:clamp(19px,2vw,25px);font-weight:700;line-height:1.4}
+.s90-item .d{font-size:13.5px;color:var(--muted);line-height:1.8}
+
+/* ========== 六问 ========== */
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.q{background:var(--ink-2);padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;gap:14px;position:relative;transition:background .45s}
+.q:hover{background:#101014}
+.q .tag{font-family:var(--num);font-size:11px;letter-spacing:.22em;color:var(--gold-dk)}
+.q .askq{font-family:var(--serif);font-size:clamp(16px,1.5vw,19px);font-weight:700;line-height:1.55;color:var(--cream)}
+.q .ans{font-size:13.5px;line-height:1.85;color:var(--muted);margin:0}
+.q .ans em{font-style:normal;color:var(--gold-lt);border-bottom:1px solid rgba(201,169,106,.3);padding-bottom:1px}
+
+/* ========== 纸面段 ========== */
+.paper{background:var(--paper);color:#151513}
+.paper h2{color:#151513}
+.paper .lead{color:rgba(21,21,19,.62)}
+.paper .eyebrow{color:#8A6F3E}
+.paper .sec-num{color:rgba(138,111,62,.11)}
+.paper .hr{background:rgba(21,21,19,.14)}
+
+/* 不做清单 */
+.no-rule{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(21,21,19,.16);
+  border:1px solid rgba(21,21,19,.16);margin-top:clamp(30px,4vw,52px);
+}
+.no-rule .r{background:var(--paper);padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;gap:6px}
+.no-rule .r .k{font-family:var(--num);font-size:11px;letter-spacing:.2em;color:#8A6F3E}
+.no-rule .r .v{font-family:var(--serif);font-size:clamp(17px,1.8vw,22px);font-weight:700;line-height:1.5}
+.no-list{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,76px)}
+.no-item{
+  display:grid;grid-template-columns:38px 1fr;gap:14px;padding:clamp(18px,2.2vw,26px) 0;
+  border-bottom:1px solid rgba(21,21,19,.16);align-items:baseline;
+}
+.no-item .idx{font-family:var(--num);font-size:12px;letter-spacing:.14em;color:#9A8562}
+.no-item .body{display:flex;flex-direction:column;gap:6px}
+.no-item .t{font-size:clamp(16px,1.7vw,20px);font-weight:600;color:#151513;position:relative;display:inline-block;width:fit-content;line-height:1.5}
+.no-item .t::after{
+  content:"";position:absolute;left:-3px;right:-3px;top:54%;height:1.5px;
+  background:linear-gradient(90deg,#A97F3F,#8A6F3E);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .9s cubic-bezier(.4,.7,.2,1);transition-delay:var(--d,.1s);
+}
+.no-list.in .no-item .t::after{transform:scaleX(1)}
+.no-item .w{font-size:13px;color:rgba(21,21,19,.55);line-height:1.7}
+
+/* ========== 三件事 ========== */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+.card{
+  position:relative;padding:clamp(26px,3vw,40px);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0) 55%);
+  display:flex;flex-direction:column;gap:16px;transition:transform .55s cubic-bezier(.2,.7,.2,1),border-color .55s,background .55s;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(201,169,106,.52);background:linear-gradient(180deg,rgba(201,169,106,.07),rgba(255,255,255,0) 60%)}
+.card .cn{font-family:var(--num);font-size:clamp(48px,6vw,74px);line-height:.9;color:rgba(201,169,106,.42);letter-spacing:.02em}
+.card .ct{font-family:var(--serif);font-size:clamp(22px,2.3vw,29px);font-weight:900;line-height:1.35;letter-spacing:-.01em}
+.card .cd{font-size:13.5px;line-height:1.9;color:var(--muted);margin:0}
+.card .cq{font-family:var(--serif);font-size:clamp(15px,1.5vw,17px);color:var(--gold-lt);line-height:1.7;padding-left:14px;border-left:2px solid rgba(201,169,106,.45);font-weight:600}
+.card .cb{margin-top:auto;padding-top:14px;border-top:1px dashed rgba(201,169,106,.22);font-size:12px;color:var(--muted-2);line-height:1.7}
+.card .cb b{color:rgba(244,241,234,.8);font-weight:500}
+.note-line{margin-top:clamp(24px,3vw,38px);font-size:12.5px;letter-spacing:.04em;color:var(--muted-2);display:flex;gap:10px;align-items:center}
+.note-line .dotline{width:26px;height:1px;background:var(--gold-dk);flex:none}
+
+/* ========== 相对论 ========== */
+.formula{
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:clamp(34px,5vw,62px) 0;text-align:center;
+  background:radial-gradient(ellipse 60% 120% at 50% 50%,rgba(201,169,106,.07),transparent 70%);
+}
+.formula .eq{
+  font-family:var(--num);font-weight:500;font-size:clamp(54px,8.6vw,118px);line-height:1;
+  letter-spacing:.03em;
+}
+.formula .eq sup{font-size:.44em;vertical-align:super;letter-spacing:0}
+.formula .lg{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(16px,3vw,44px);margin-top:22px}
+.formula .lg i{font-style:normal;font-size:11.5px;letter-spacing:.12em;color:var(--muted)}
+.formula .lg i b{font-family:var(--num);font-size:15px;color:var(--gold-lt);font-weight:500;margin-right:6px}
+.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(34px,4vw,54px)}
+.ref{background:var(--ink-2);padding:clamp(24px,2.8vw,38px);display:flex;flex-direction:column;gap:14px}
+.ref .rt{font-size:11px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+.ref .rn{font-family:var(--serif);font-size:clamp(19px,2vw,24px);font-weight:800;line-height:1.4}
+.ref .rf{font-family:var(--num);font-size:15px;color:rgba(244,241,234,.62);line-height:1.75;letter-spacing:.03em}
+.ref .rc{margin-top:auto;padding-top:16px;border-top:1px dashed rgba(201,169,106,.2);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.ref .rc .k{font-size:10.5px;letter-spacing:.16em;color:var(--muted-2)}
+.ref .rc .v{font-family:var(--num);font-size:clamp(22px,2.6vw,30px);color:var(--gold-lt);line-height:1}
+.ref:last-child .rc .v{background:linear-gradient(90deg,#EBD6A9,#C9A96A);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ========== 域名地契 ========== */
+.deed-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,60px);align-items:center}
+.deed{
+  position:relative;padding:clamp(34px,4.6vw,62px);border:1px solid rgba(201,169,106,.42);
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%,rgba(201,169,106,.13),transparent 68%),
+    linear-gradient(180deg,#0C0C11,#08080B);
+  overflow:hidden;
+}
+.deed::before{content:"";position:absolute;inset:9px;border:1px solid rgba(201,169,106,.16);pointer-events:none}
+.deed .dh{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;position:relative;z-index:2}
+.deed .dt{display:flex;flex-direction:column;gap:4px}
+.deed .dt .z{font-family:var(--serif);font-size:clamp(15px,1.6vw,18px);font-weight:700;letter-spacing:.16em;color:var(--gold-lt)}
+.deed .dt .e{font-size:9.5px;letter-spacing:.28em;color:var(--muted-2)}
+.deed .no{font-family:var(--num);font-size:12px;letter-spacing:.18em;color:var(--muted);text-align:right;line-height:1.8}
+.deed .dm{
+  font-family:var(--num);font-weight:500;font-size:clamp(30px,5.6vw,68px);line-height:1.05;
+  letter-spacing:-.012em;margin:clamp(22px,3.2vw,38px) 0 8px;position:relative;z-index:2;word-break:break-word;
+}
+.deed .ds{font-size:12px;letter-spacing:.14em;color:var(--muted);position:relative;z-index:2}
+.deed .dline{height:1px;background:linear-gradient(90deg,rgba(201,169,106,.5),rgba(201,169,106,.08));margin:clamp(20px,3vw,32px) 0;position:relative;z-index:2}
+.deed .dfoot{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;position:relative;z-index:2}
+.deed .dfoot .col{display:flex;flex-direction:column;gap:5px}
+.deed .dfoot .k{font-size:9.5px;letter-spacing:.24em;color:var(--muted-2)}
+.deed .dfoot .v{font-size:12.5px;color:rgba(244,241,234,.8);letter-spacing:.06em}
+.seal{
+  width:74px;height:74px;border:1px solid rgba(201,169,106,.55);border-radius:50%;
+  display:grid;place-items:center;flex:none;transform:rotate(-9deg);
+  box-shadow:0 0 0 4px rgba(201,169,106,.06) inset;
+}
+.seal .in{display:flex;flex-direction:column;align-items:center;gap:1px}
+.seal .in .c{font-family:var(--serif);font-size:24px;font-weight:900;color:var(--gold);line-height:1}
+.seal .in .s{font-size:7px;letter-spacing:.2em;color:rgba(201,169,106,.7)}
+.dpoints{display:flex;flex-direction:column;gap:clamp(20px,2.6vw,30px)}
+.dp{display:grid;grid-template-columns:30px 1fr;gap:16px;align-items:start;padding-bottom:clamp(20px,2.6vw,30px);border-bottom:1px solid rgba(201,169,106,.14)}
+.dp:last-child{border-bottom:0;padding-bottom:0}
+.dp .i{font-family:var(--num);font-size:13px;color:var(--gold);letter-spacing:.14em;padding-top:4px}
+.dp .h{display:flex;flex-direction:column;gap:7px}
+.dp .h .t{font-family:var(--serif);font-size:clamp(17px,1.8vw,21px);font-weight:700;line-height:1.45}
+.dp .h .d{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
+
+/* ========== 单位经济 ========== */
+.eco{border-top:1px solid var(--line)}
+.eco-row{display:grid;grid-template-columns:1.35fr .8fr 1.4fr;gap:clamp(12px,2vw,28px);padding:clamp(15px,1.8vw,22px) 0;border-bottom:1px solid rgba(201,169,106,.12);align-items:baseline}
+.eco-row.hd{padding:10px 0;border-bottom:1px solid var(--line)}
+.eco-row.hd span{font-size:10px;letter-spacing:.24em;color:var(--muted-2)}
+.eco-row .m{font-size:13.5px;color:rgba(244,241,234,.82);display:flex;align-items:center;gap:8px}
+.eco-row .v{font-family:var(--num);font-size:clamp(18px,2vw,24px);color:var(--gold-lt);letter-spacing:.02em}
+.eco-row .r{font-size:12px;color:var(--muted);line-height:1.7}
+.eco-note{margin-top:22px;font-size:11.5px;color:var(--muted-2);letter-spacing:.03em}
+
+/* ========== 壁垒 ========== */
+.moat{border-top:1px solid var(--line)}
+.layer{display:grid;grid-template-columns:56px 1fr 190px;gap:clamp(16px,2.4vw,32px);padding:clamp(22px,2.8vw,34px) 0;border-bottom:1px solid rgba(201,169,106,.16);align-items:center;transition:padding .5s}
+.layer:hover{padding-left:6px}
+.layer .ln{font-family:var(--num);font-size:13px;letter-spacing:.2em;color:var(--gold)}
+.layer .lh{display:flex;flex-direction:column;gap:6px}
+.layer .lh .t{font-family:var(--serif);font-size:clamp(19px,2.1vw,25px);font-weight:800;line-height:1.4}
+.layer .lh .d{font-size:12.5px;color:var(--muted);line-height:1.75;margin:0}
+.layer .lb{height:4px;background:rgba(255,255,255,.13);position:relative}
+.layer .lb i{position:absolute;left:0;top:0;bottom:0;width:var(--w);background:linear-gradient(90deg,#8A6F3E,#F2DFB4);box-shadow:0 0 14px rgba(201,169,106,.35);transition:width 1.1s cubic-bezier(.3,.7,.2,1)}
+.layer .lb .cap{position:absolute;right:0;top:-20px;font-size:10px;letter-spacing:.14em;color:rgba(201,169,106,.82);white-space:nowrap}
+
+/* ========== 路线图 ========== */
+.time{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2.4vw,28px);position:relative;padding-top:34px}
+.time::before{content:"";position:absolute;left:0;right:0;top:8px;height:1px;background:rgba(21,21,19,.28)}
+.tn{position:relative;display:flex;flex-direction:column;gap:9px}
+.tn::before{content:"";position:absolute;top:-29px;left:0;width:11px;height:11px;border-radius:50%;background:#8A6F3E;box-shadow:0 0 0 3px rgba(138,111,62,.16)}
+.tn .tm{font-family:var(--num);font-size:12px;letter-spacing:.18em;color:#8A6F3E}
+.tn .tt{font-family:var(--serif);font-size:clamp(16px,1.7vw,19px);font-weight:700;line-height:1.5;color:#151513}
+.tn .td{font-size:12px;line-height:1.8;color:rgba(21,21,19,.55)}
+
+/* ========== 红队 ========== */
+.risk{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+.rk{border:1px solid rgba(176,101,90,.22);padding:clamp(24px,2.8vw,36px);display:flex;flex-direction:column;gap:14px;background:linear-gradient(180deg,rgba(176,101,90,.055),transparent 62%)}
+.rk .if{font-size:10.5px;letter-spacing:.24em;color:#C18577}
+.rk .q{font-family:var(--serif);font-size:clamp(17px,1.9vw,21px);font-weight:700;line-height:1.55;padding:0;background:none;border:0;display:block}
+.rk .a{font-size:12.8px;line-height:1.85;color:var(--muted);margin:0}
+.rk .s{font-size:11px;color:rgba(244,241,234,.5);letter-spacing:.04em;padding-top:12px;border-top:1px dashed rgba(176,101,90,.22)}
+
+/* ========== Ask ========== */
+.ask{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.ask-n{display:flex;flex-direction:column;gap:14px}
+.a-label{font-size:10px;letter-spacing:.26em;color:var(--gold);text-transform:uppercase}
+.a-meta{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin-top:clamp(16px,2.4vw,26px);padding-top:clamp(16px,2.4vw,24px);border-top:1px solid rgba(201,169,106,.16)}
+.a-mi{display:flex;flex-direction:column;gap:4px}
+.a-mi .k{font-size:9.5px;letter-spacing:.2em;color:var(--muted-2)}
+.a-mi .v{font-family:var(--num);font-size:clamp(17px,1.9vw,22px);color:var(--gold-lt);letter-spacing:.04em;line-height:1.3}
+.a-mi.wide{grid-column:1/-1}
+.ask-n .big{font-family:var(--num);font-size:clamp(64px,10vw,132px);line-height:.95;letter-spacing:-.01em}
+.ask-n .meta{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:11.5px;letter-spacing:.16em;color:var(--muted);padding-top:8px}
+.ask-n .meta b{color:var(--gold-lt);font-weight:500;font-family:var(--num);font-size:14px;letter-spacing:.06em}
+.alloc{display:flex;flex-direction:column;gap:16px;padding-top:2px}
+.al-bar{display:flex;height:13px;width:100%;overflow:hidden;border:1px solid rgba(201,169,106,.28);background:rgba(255,255,255,.03)}
+.al-bar i{height:100%;background:linear-gradient(180deg,#F5E4BB,#C9A96A)}
+.al-bar i:nth-child(2){opacity:.78}
+.al-bar i:nth-child(3){opacity:.56}
+.al-bar i:nth-child(4){opacity:.34}
+.al-list{display:flex;flex-direction:column;gap:13px;margin-top:6px}
+.al-row{display:grid;grid-template-columns:9px 1fr auto;gap:12px;align-items:center;font-size:12.5px;color:var(--muted);padding-bottom:11px;border-bottom:1px dashed rgba(201,169,106,.13)}
+.al-row .sq{width:8px;height:8px;background:var(--gold);opacity:1}
+.al-row:nth-child(2) .sq{opacity:.78}
+.al-row:nth-child(3) .sq{opacity:.56}
+.al-row:nth-child(4) .sq{opacity:.34}
+.al-row .vv{font-family:var(--num);font-size:15px;color:var(--gold-lt);letter-spacing:.04em}
+.ask-ft{margin-top:clamp(26px,3.6vw,46px);display:flex;flex-wrap:wrap;gap:14px 30px;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;letter-spacing:.1em;color:var(--muted-2)}
+
+/* ========== 收尾 ========== */
+.final{position:relative;padding:clamp(90px,14vw,190px) 0 clamp(70px,10vw,120px);text-align:center;overflow:hidden}
+.final::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 60% at 50% 40%,rgba(201,169,106,.14),transparent 70%);
+}
+.final .inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:clamp(20px,3vw,32px)}
+.final .q1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6.4vw,88px);line-height:1.16;letter-spacing:-.02em;margin:0}
+.final .q2{font-family:var(--serif);font-size:clamp(17px,2.2vw,26px);color:var(--muted);letter-spacing:.06em;margin:0;font-weight:600}
+.final .dm2{font-family:var(--num);font-size:clamp(15px,2vw,22px);letter-spacing:.14em;color:var(--gold-lt);border-top:1px solid var(--line);padding-top:22px;margin-top:10px}
+.foot{border-top:1px solid var(--line);padding:34px 0 44px}
+.foot-in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;align-items:flex-start}
+.foot .l{display:flex;flex-direction:column;gap:6px}
+.foot .l .n{font-size:12px;letter-spacing:.3em;color:rgba(244,241,234,.7)}
+.foot .l .d{font-size:10.5px;color:var(--muted-2);letter-spacing:.06em;line-height:1.8}
+.foot .r{font-size:10.5px;color:var(--muted-2);letter-spacing:.06em;line-height:1.9;text-align:right;max-width:46ch}
+
+/* ========== 响应式 ========== */
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .stage{order:-1;aspect-ratio:1.25;max-height:52vh;margin:0 auto;max-width:560px}
+  .hero{min-height:auto;padding-top:26px}
+  .s90{grid-template-columns:1fr 1fr}
+  .three{grid-template-columns:1fr}
+  .refs{grid-template-columns:1fr}
+  .deed-wrap{grid-template-columns:1fr}
+  .ask{grid-template-columns:1fr}
+  .time{grid-template-columns:1fr 1fr;row-gap:34px}
+  .time::before{display:none}
+  .tn::before{display:none}
+  .layer{grid-template-columns:40px 1fr;}
+  .layer .lb{display:none}
+  .risk{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .nav-links{display:none}
+  .h-stats{gap:18px}
+  .qa{grid-template-columns:1fr}
+  .no-list{grid-template-columns:1fr}
+  .no-rule{grid-template-columns:1fr}
+  .s90{grid-template-columns:1fr}
+  .eco-row{grid-template-columns:1fr auto;gap:6px 14px}
+  .eco-row .r{grid-column:1/-1;padding-bottom:4px}
+  .eco-row.hd .r{display:none}
+  .final .q1{font-size:clamp(28px,8.5vw,44px)}
+  .stage{max-height:46vh}
+  .sec-num{opacity:.6}
+  h1{font-size:clamp(30px,8.4vw,42px)}
+}
+@media print{.rv{opacity:1!important;transform:none!important}.no-item .t::after{transform:scaleX(1)!important}}
+@media (prefers-reduced-motion:reduce){
+  .marq-track{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  .hint .dot{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ========== 导航 ========== -->
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top">
+      <span class="mark"><i></i></span>
+      <span class="name">AIXIANGLIAN</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#no">不做清单</a>
+      <a href="#three">三件事</a>
+      <a href="#theory">相对论</a>
+      <a href="#domain">域名</a>
+      <a href="#ask">融资</a>
+    </nav>
+    <a class="nav-cta" href="#ask">预约路演</a>
+    <span class="bar" id="bar"></span>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========== 首屏 ========== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="h-kicker"><span>品类域名持有者 · AiXiangLian.com</span></div>
+      <h1>
+        <span class="l1">别的 AI 记住你。</span>
+        <span class="l2 gold-text">我们的 AI 记住你们。</span>
+      </h1>
+      <p class="h-sub">一条 28 克的项链，两个身份：佩戴者的第二大脑，送礼者的关系凭证。我们不与手机争注意力，我们与遗忘争时间。</p>
+      <div class="h-stats">
+        <div class="h-stat"><span class="v">3</span><span class="k">个功能</span></div>
+        <div class="h-stat"><span class="v">0</span><span class="k">个别人做过的功能</span></div>
+        <div class="h-stat"><span class="v">1</span><span class="k">个不可复制的域名</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn solid" href="#no"><span>看我们的不做清单</span><span class="ar">→</span></a>
+        <a class="btn" href="#theory"><span>看相对论</span><span class="ar">↗</span></a>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="glow"></div>
+      <div class="halo"></div>
+      <canvas id="c3d"></canvas>
+      <img class="hero-fallback" id="fb" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W8zdbYC0yonKOaxZ6NlcbLkvnVg" alt="AI 项链 · 香槟金吊坠与黑色陶瓷面">
+      <div class="badge360">360°</div>
+      <div class="hint" id="hint"><span class="dot"></span><span>拖动旋转 · 一条项链的两个视角</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span class="tx">往下 90 秒</span><span class="ln"></span></div>
+</section>
+
+<!-- ========== 金句带 ========== -->
+<div class="marq" aria-hidden="true">
+  <div class="marq-track">
+    <div class="marq-seq">
+      <span>算力会贬值，记忆会增值</span><i>◆</i>
+      <span>功能会被抄走，域名不会</span><i>◆</i>
+      <span>别人卖硬件，我们卖入口</span><i>◆</i>
+      <span>项链戴给 AI 看的是传感器，戴给人看的是信物</span><i>◆</i>
+      <span>搜索找文件，我们找那句话</span><i>◆</i>
+      <span>流量是租的，域名是买的</span><i>◆</i>
+      <span>AI 会过时，项链不会</span><i>◆</i>
+    </div>
+    <div class="marq-seq">
+      <span>算力会贬值，记忆会增值</span><i>◆</i>
+      <span>功能会被抄走，域名不会</span><i>◆</i>
+      <span>别人卖硬件，我们卖入口</span><i>◆</i>
+      <span>项链戴给 AI 看的是传感器，戴给人看的是信物</span><i>◆</i>
+      <span>搜索找文件，我们找那句话</span><i>◆</i>
+      <span>流量是租的，域名是买的</span><i>◆</i>
+      <span>AI 会过时，项链不会</span><i>◆</i>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 00 · 90 秒 ========== -->
+<section class="sec" id="s90">
+  <span class="sec-num">00</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>The 90 Seconds</span></div>
+      <h2>如果只看 90 秒，<br>请看这四行。</h2>
+      <p class="lead">评委的时间比投资人的钱更贵。所以我们把整份 BP 压缩成四句话——它们成立，其余才成立。</p>
+    </div>
+    <div class="s90 rv">
+      <div class="s90-item"><span class="n">01 / 一句话</span><span class="t">不是可穿戴设备，是可佩戴的关系。</span><span class="d">硬件是壳，记忆是内容，关系是账户。</span></div>
+      <div class="s90-item"><span class="n">02 / 一个域名</span><span class="t">AiXiangLian.com，品类词的地契。</span><span class="d">拼音全拼，中文用户搜索零翻译直达，不买广告也在第一屏。</span></div>
+      <div class="s90-item"><span class="n">03 / 三件事</span><span class="t">记、找、送。多一件都不做。</span><span class="d">能被手机替代的、能被大厂复制的，一律出局。</span></div>
+      <div class="s90-item"><span class="n">04 / 一个公式</span><span class="t">V = R × M²</span><span class="d">价值 = 关系数 × 记忆深度的平方。记忆会复利，硬件不会。</span></div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>讲不清 90 秒的项目，讲 90 分钟也不会清楚。</span></div>
+  </div>
+</section>
+
+<!-- ========== 01 · 六问 ========== -->
+<section class="sec" id="qa">
+  <span class="sec-num">01</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Pre-empted Objections</span></div>
+      <h2>投资人一定会问的六句话，<br>我们先答。</h2>
+      <p class="lead">路演最贵的不是被问倒，是把同一个问题回答六遍还没答到点上。所以这六问，我们提前放在第一页。</p>
+    </div>
+    <div class="qa rv">
+      <div class="q"><span class="tag">Q1 · 伪需求</span><span class="askq">「这不就是个 AI 小玩具？」</span><p class="ans">玩具卖功能，我们卖身份。功能三个月过时，身份三年还在。<em>而且我们只做三个功能，全都不在"玩具"的射程内。</em></p></div>
+      <div class="q"><span class="tag">Q2 · 被复制</span><span class="askq">「大厂三个月就抄完了。」</span><p class="ans">结构可以抄，域名抄不走，双人关系数据抄不走。真被正面碾压，我们退到 B 面：<em>做关系数据与品类域名授权，硬件白送当入口。</em></p></div>
+      <div class="q"><span class="tag">Q3 · 库存</span><span class="askq">「硬件库存和退货率怎么扛？」</span><p class="ans">不做库存，做预售；硬件按成本定价，把利润让给订阅。<em>硬件是漏斗，不是生意。</em>退货率高的从来是"功能机"，不是"信物"。</p></div>
+      <div class="q"><span class="tag">Q4 · 留存</span><span class="askq">「用户凭什么每月付费？」</span><p class="ans">不为功能付费，为关系存续付费。停订不丢数据，<em>只是暂停一段关系的记忆</em>——这是唯一无法被替代的订阅理由。</p></div>
+      <div class="q"><span class="tag">Q5 · 隐私</span><span class="askq">「麦克风常开，合规过得了吗？」</span><p class="ans">不录音、不转写、不常开麦。只记"按下的那一刻"。<em>记忆端侧加密，项链即私钥，摘下即断连。</em>我们能过审，是因为我们本来就没打算偷听。</p></div>
+      <div class="q"><span class="tag">Q6 · 付费方</span><span class="askq">「到底谁付钱？」</span><p class="ans">送礼的人付钱，佩戴的人留存。<em>支付方与使用方分离</em>，是消费硬件里最被忽略的一层红利——也是我们 CAC 结构性低于同行的原因。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 02 · 不做清单 ========== -->
+<section class="sec paper" id="no">
+  <span class="sec-num">02</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Negative List</span></div>
+      <h2>我们的「不做清单」，<br>比「要做的事」更长。</h2>
+      <p class="lead">下面这些能力，友商已经做完、做透、做成了白菜价。我们一个都不碰——不是不会，是不值得。评委最容易记住的，往往是一家公司敢放弃什么。</p>
+    </div>
+
+    <div class="no-list rv" id="nolist">
+      <div class="no-item"><span class="idx">01</span><span class="body"><span class="t">录音转写 / 会议纪要</span><span class="w">pendant 类产品与录音笔已把它做成标配，价格战打到 199 元。</span></span></div>
+      <div class="no-item"><span class="idx">02</span><span class="body"><span class="t">实时翻译</span><span class="w">手机系统级免费，耳机已内置，硬件做这个是给手机打补丁。</span></span></div>
+      <div class="no-item"><span class="idx">03</span><span class="body"><span class="t">语音问答助手</span><span class="w">所有音箱、所有手机都已占位，我们多一个唤醒词毫无意义。</span></span></div>
+      <div class="no-item"><span class="idx">04</span><span class="body"><span class="t">情感陪聊</span><span class="w">大模型陪伴产品已经过剩，且这一层最容易被平台政策一刀切。</span></span></div>
+      <div class="no-item"><span class="idx">05</span><span class="body"><span class="t">心率 / 血氧监测</span><span class="w">手表与戒指已垄断，医疗级认证是一道我们不想付的入场费。</span></span></div>
+      <div class="no-item"><span class="idx">06</span><span class="body"><span class="t">第一视角拍摄</span><span class="w">眼镜已经先行，项链挂摄像头既难看又难合规。</span></span></div>
+      <div class="no-item"><span class="idx">07</span><span class="body"><span class="t">音乐与播客</span><span class="w">耳机的主场。脖子不该抢耳朵的活。</span></span></div>
+      <div class="no-item"><span class="idx">08</span><span class="body"><span class="t">日程与待办</span><span class="w">手机原生产品不可撼动，我们做只是二流复制品。</span></span></div>
+    </div>
+
+    <div class="no-rule rv">
+      <div class="r"><span class="k">RULE 01</span><span class="v">能被手机替代的，不做。</span></div>
+      <div class="r"><span class="k">RULE 02</span><span class="v">能被大厂三个月复制的，不做。</span></div>
+      <div class="r"><span class="k">RULE 03</span><span class="v">需要教育用户三年的，不做。</span></div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>减法不是克制，是定价权。</span></div>
+  </div>
+</section>
+
+<!-- ========== 03 · 三件事 ========== -->
+<section class="sec" id="three">
+  <span class="sec-num">03</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Only Three Things</span></div>
+      <h2>一条项链，<br>只做三件事。</h2>
+      <p class="lead">记、找、送。三个动作构成一个闭环：按下是输入，召回是输出，送人是分发。别的都不做。</p>
+    </div>
+    <div class="three rv">
+      <div class="card">
+        <span class="cn">01</span>
+        <span class="ct">记 · 主动记忆，<br>不是全程录音</span>
+        <p class="cd">按下吊坠，只生成一张「记忆卡」：一句话、一个时间、一个场景、一种情绪。不存音频，不存全文，不上传云端。</p>
+        <span class="cq">录音是证据，记忆是礼物。</span>
+        <span class="cb">别人做不了：<b>他们卖"记得完整"，我们卖"记得恰好"。</b></span>
+      </div>
+      <div class="card">
+        <span class="cn">02</span>
+        <span class="ct">找 · 用关系检索，<br>不是关键词</span>
+        <p class="cd">「她上个月提过想要的那个」——一句话召回。索引不是文件，是人。你问的是"关于她的事"，不是"含某个词的记录"。</p>
+        <span class="cq">搜索找文件，我们找那句话。</span>
+        <span class="cb">别人做不了：<b>单机数据是文件柜，双人数据才是索引。</b></span>
+      </div>
+      <div class="card">
+        <span class="cn">03</span>
+        <span class="ct">送 · 一条项链，<br>一个关系频道</span>
+        <p class="cd">配对即激活。情侣、母女、祖孙、挚友。两个人共享一个记忆频道，激活即订阅，订阅由送礼人支付。</p>
+        <span class="cq">送礼送的不是硬件，是"我会记得"的凭证。</span>
+        <span class="cb">别人做不了：<b>所有硬件都卖给"自己"，只有我们卖给"我们"。</b></span>
+      </div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>三个功能共享同一个前提：都不需要麦克风常开。</span></div>
+  </div>
+</section>
+
+<!-- ========== 04 · 相对论 ========== -->
+<section class="sec" id="theory">
+  <span class="sec-num">04</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Theory of Relativity</span></div>
+      <h2>同一个产品，<br>三种参照系，三个天花板。</h2>
+      <p class="lead">投资人真正在问的不是"这东西好不好"，而是"你把它放在哪个货架上"。参照系选错，再努力也是小生意。</p>
+    </div>
+
+    <div class="formula rv">
+      <div class="eq gold-text">V = R × M<sup>2</sup></div>
+      <div class="lg">
+        <i><b>V</b>关系价值</i>
+        <i><b>R</b>关系数</i>
+        <i><b>M</b>记忆深度 · 复利</i>
+      </div>
+    </div>
+    <p class="lead rv" style="margin-top:clamp(22px,3vw,34px);max-width:70ch">项链净重 28 克。可当它乘上「关系」的平方，重量就不再是它的量级——这是 AI 硬件的 E = mc²：质量很小，系数极大。</p>
+
+    <div class="refs rv">
+      <div class="ref">
+        <span class="rt">Reference A</span>
+        <span class="rn">工具参照系</span>
+        <span class="rf">估值 = 出货量 × 毛利<br>你看到的是一家小硬件公司。</span>
+        <div class="rc"><span class="k">天花板</span><span class="v">3 亿</span></div>
+      </div>
+      <div class="ref">
+        <span class="rt">Reference B</span>
+        <span class="rn">入口参照系</span>
+        <span class="rf">估值 = 品类搜索份额 × 品牌溢价<br>你看到的是一个品类的地主。</span>
+        <div class="rc"><span class="k">天花板</span><span class="v">30 亿</span></div>
+      </div>
+      <div class="ref">
+        <span class="rt">Reference C</span>
+        <span class="rn">关系参照系</span>
+        <span class="rf">估值 = 关系数 × 记忆深度² × 订阅<br>你看到的是一座记忆银行。</span>
+        <div class="rc"><span class="k">天花板</span><span class="v">不封顶</span></div>
+      </div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>相对论第一课：价值没有绝对值，只有参照系。</span></div>
+  </div>
+</section>
+
+<!-- ========== 05 · 域名 ========== -->
+<section class="sec" id="domain">
+  <span class="sec-num">05</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Domain as Deed</span></div>
+      <h2>AiXiangLian.com 不是网址，<br>是品类的地契。</h2>
+    </div>
+    <div class="deed-wrap rv">
+      <div class="deed">
+        <div class="dh">
+          <div class="dt"><span class="z">品类地契</span><span class="e">CATEGORY DEED · CHINA</span></div>
+          <div class="no">NO. 001<br>REG. 2026</div>
+        </div>
+        <div class="dm gold-text">AiXiangLian.com</div>
+        <span class="ds">拼音全拼 · 品类词 · 一次持有，永久续期</span>
+        <div class="dline"></div>
+        <div class="dfoot">
+          <div class="col"><span class="k">标的</span><span class="v">"AI 项链"四个字的第一搜索入口</span></div>
+          <div class="col"><span class="k">持有人</span><span class="v">本项目主体（唯一）</span></div>
+          <div class="seal"><span class="in"><span class="c">契</span><span class="s">DEED</span></span></div>
+        </div>
+      </div>
+
+      <div class="dpoints">
+        <div class="dp"><span class="i">01</span><span class="h"><span class="t">零翻译成本</span><p class="d">中文用户搜"AI项链"，四个字，全拼直接命中。不需要解释品牌名，不需要投放品牌词——域名本身就是答案。</p></span></div>
+        <div class="dp"><span class="i">02</span><span class="h"><span class="t">四个免费渠道</span><p class="d">自然搜索、口播、名片、防伪。别人按点击付费，我们按年续费。CPL 从 80 涨到 300 的这五年，我们的"租金"没涨过。</p></span></div>
+        <div class="dp"><span class="i">03</span><span class="h"><span class="t">定义权比流量贵</span><p class="d">谁拥有品类词，谁定义品类标准。后来者做同款，搜索时仍要经过我们的门口——这是唯一不需要融资就能建立的渠道壁垒。</p></span></div>
+      </div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>流量是租的，域名是买的。</span></div>
+  </div>
+</section>
+
+<!-- ========== 06 · 单位经济 ========== -->
+<section class="sec" id="model">
+  <span class="sec-num">06</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Unit Economics</span></div>
+      <h2>硬件不赚钱，<br>关系才赚钱。</h2>
+      <p class="lead">把硬件毛利让给用户，是换取"关系账户"开户费的代价。真正的生意，从第二年开始。</p>
+    </div>
+    <div class="eco rv">
+      <div class="eco-row hd"><span>项目</span><span>数值</span><span>说明</span></div>
+      <div class="eco-row"><span class="m">单台硬件售价</span><span class="v">¥699</span><span class="r">首饰级定价，礼物价位而非电子产品价位</span></div>
+      <div class="eco-row"><span class="m">单台 BOM</span><span class="v">¥245</span><span class="r">镀金合金 + 端侧芯片 + 陶瓷面，不含模具摊销</span></div>
+      <div class="eco-row"><span class="m">硬件毛利率</span><span class="v">65%</span><span class="r">不靠硬件赚钱，靠它把人带进关系账户</span></div>
+      <div class="eco-row"><span class="m">年度关系订阅</span><span class="v">¥199</span><span class="r">由送礼人支付，随礼物一同送出</span></div>
+      <div class="eco-row"><span class="m">首年续费率</span><span class="v">60%</span><span class="r">关系越久越难停，这是订阅的物理基础</span></div>
+      <div class="eco-row"><span class="m">首两年 LTV</span><span class="v">≈¥772</span><span class="r">454 + 199 + 119，未计入双人套装的加价</span></div>
+      <div class="eco-row"><span class="m">自然流量 CAC</span><span class="v">≈¥0</span><span class="r">域名即渠道，搜索即获客</span></div>
+      <div class="eco-row"><span class="m">投放对照 CAC</span><span class="v">≈¥180</span><span class="r">同类 AI 硬件的行业均值</span></div>
+      <div class="eco-row"><span class="m">LTV / CAC</span><span class="v">≈4.3</span><span class="r">且分母随品类搜索份额上升继续下降</span></div>
+    </div>
+    <div class="eco-note rv">示意假设，用于说明结构，非财务承诺。BOM 与 CAC 取行业区间中位数。</div>
+    <div class="note-line rv"><span class="dotline"></span><span>我们卖的不是硬件毛利，是关系的复利。</span></div>
+  </div>
+</section>
+
+<!-- ========== 07 · 壁垒 ========== -->
+<section class="sec" id="moat">
+  <span class="sec-num">07</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Moat</span></div>
+      <h2>四层壁垒，<br>前三层抄不走。</h2>
+    </div>
+    <div class="moat rv">
+      <div class="layer">
+        <span class="ln">01</span>
+        <span class="lh"><span class="t">品类域名</span><p class="d">不能注册，只能收购。对手想买，得先问我们卖不卖。</p></span>
+        <span class="lb"><i style="--w:96%"></i><span class="cap">不可复制</span></span>
+      </div>
+      <div class="layer">
+        <span class="ln">02</span>
+        <span class="lh"><span class="t">双人关系图谱</span><p class="d">迁移成本不是导数据，是重建一段关系。用户换机可以，换关系不行。</p></span>
+        <span class="lb"><i style="--w:82%"></i><span class="cap">高迁移成本</span></span>
+      </div>
+      <div class="layer">
+        <span class="ln">03</span>
+        <span class="lh"><span class="t">送礼场景</span><p class="d">获客成本由送礼人承担，结构性低于所有"自助购买"的硬件。</p></span>
+        <span class="lb"><i style="--w:64%"></i><span class="cap">低成本获客</span></span>
+      </div>
+      <div class="layer">
+        <span class="ln">04</span>
+        <span class="lh"><span class="t">首饰级工艺</span><p class="d">可以抄，但 65% 毛利不值得抄。大厂看不上，小厂抄不起。</p></span>
+        <span class="lb"><i style="--w:34%"></i><span class="cap">可抄但不划算</span></span>
+      </div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>能被抄走的，我们本来就没打算靠它活。</span></div>
+  </div>
+</section>
+
+<!-- ========== 08 · 路线图 ========== -->
+<section class="sec paper" id="road">
+  <span class="sec-num">08</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Roadmap · 12 Months</span></div>
+      <h2>12 个月，<br>把「记得」卖成「记得住」。</h2>
+    </div>
+    <div class="time rv">
+      <div class="tn"><span class="tm">T + 30</span><span class="tt">本页上线</span><span class="td">域名备案、落地页、预售名单；100 台工程机打样，跑通"按下—成卡"。</span></div>
+      <div class="tn"><span class="tm">T + 90</span><span class="tt">30 对真实关系</span><span class="td">情侣 / 母女 / 祖孙各 10 对，内测记忆卡日活 > 3 次，验证"找"的召回率。</span></div>
+      <div class="tn"><span class="tm">T + 180</span><span class="tt">1000 台小批量</span><span class="td">抖音礼物季首发，双人套装为主 SKU，目标首个万人订阅池。</span></div>
+      <div class="tn"><span class="tm">T + 365</span><span class="tt">订阅破万</span><span class="td">5000 对关系频道，启动 B2B 授权：婚庆、银饰品牌、养老机构。</span></div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>先卖"记得"，再卖"记得住"。</span></div>
+  </div>
+</section>
+
+<!-- ========== 09 · 红队 ========== -->
+<section class="sec" id="red">
+  <span class="sec-num">09</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>Red Team</span></div>
+      <h2>如果我们错了，<br>会怎么错。</h2>
+      <p class="lead">一个只会在顺境里成立的模型，不叫模型，叫愿望。所以我们先替对手把自己拆一遍。</p>
+    </div>
+    <div class="risk rv">
+      <div class="rk"><span class="if">IF 01</span><span class="q">用户不愿为「记忆」付费</span><p class="a">退化为高端礼品品牌：65% 硬件毛利 + 双人套装加价，仍是一门能活的生意，只是增长速度从指数变成线性。</p><span class="s">结论：下限可控，不会归零。</span></div>
+      <div class="rk"><span class="if">IF 02</span><span class="q">大厂正面碾压</span><p class="a">不拼硬件，转做关系数据服务与品类域名授权。硬件白送做入口，收入来自 B 端（婚庆、银饰、康养）的关系内容系统。</p><span class="s">结论：把战场从货架换到地契。</span></div>
+      <div class="rk"><span class="if">IF 03</span><span class="q">监管要求纯端侧</span><p class="a">端侧从"可选项"变成"唯一解"。我们的架构一开始就没有云端记忆，别人的合规成本会变成我们的护城河。</p><span class="s">结论：最坏的政策是我们的利好。</span></div>
+    </div>
+    <div class="note-line rv"><span class="dotline"></span><span>只在顺境成立的模型，不叫模型，叫愿望。</span></div>
+  </div>
+</section>
+
+<!-- ========== 10 · Ask ========== -->
+<section class="sec" id="ask">
+  <span class="sec-num">10</span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow"><span>The Ask</span></div>
+      <h2>我们要的不是钱，<br>是 12 个月。</h2>
+    </div>
+    <div class="ask rv">
+      <div class="ask-n">
+        <span class="a-label">Angel Round</span>
+        <span class="big gold-text">¥500<sup style="font-size:.32em;vertical-align:super">万</sup></span>
+        <div class="a-meta">
+          <div class="a-mi"><span class="k">出让</span><span class="v">10%</span></div>
+          <div class="a-mi"><span class="k">投前估值</span><span class="v">¥4,500 万</span></div>
+          <div class="a-mi wide"><span class="k">团队配置</span><span class="v" style="font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:rgba(244,241,234,.76)">珠宝供应链 / 端侧模型 / 品牌增长 · 三人核心</span></div>
+        </div>
+      </div>
+      <div class="alloc">
+        <span class="a-label">Use of Funds</span>
+        <div class="al-bar"><i style="width:30%"></i><i style="width:30%"></i><i style="width:25%"></i><i style="width:15%"></i></div>
+        <div class="al-list">
+          <div class="al-row"><span class="sq"></span><span>模具与认证 · 含首饰级工艺打样</span><span class="vv">30%</span></div>
+          <div class="al-row"><span class="sq"></span><span>首批 1000 台量产与备料</span><span class="vv">30%</span></div>
+          <div class="al-row"><span class="sq"></span><span>内容、礼赠渠道与达人分发</span><span class="vv">25%</span></div>
+          <div class="al-row"><span class="sq"></span><span>合规、法务与数据安全审计</span><span class="vv">15%</span></div>
+        </div>
+          </div>
+      </div>
+    </div>
+    <div class="ask-ft rv"><span>里程碑：12 个月 1 万订阅 = 下一轮的入场券</span><span>下一轮目标：关系频道 5,000 对</span><span>可尽调：域名权属 / BOM 报价 / 内测数据</span></div>
+    <div class="note-line rv"><span class="dotline"></span><span>融资不是终点，是把参照系换成关系的那一下。</span></div>
+  </div>
+</section>
+
+<!-- ========== 收尾 ========== -->
+<section class="final">
+  <div class="wrap inner">
+    <h2 class="q1 rv">AI 会过时，<br><span class="gold-text">项链不会。</span></h2>
+    <p class="q2 rv">记住一个人，是最贵的服务。</p>
+    <div class="dm2 rv">AiXiangLian.com</div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="l">
+      <span class="n">AIXIANGLIAN · AI 项链</span>
+      <span class="d">品类域名持有者 · 可佩戴的关系入口<br>© 2026 AiXiangLian.com</span>
+    </div>
+    <div class="r">本页面为项目概念演示稿，用于路演与评审沟通；其中商业模式、单位经济与路线图均为示意假设，不构成财务预测或投资建议。</div>
+  </div>
+</footer>
+
+<!-- ========== 3D 场景 ========== -->
+<script>
+window.__heroOK = false;
+window.__heroFail = function () {
+  if (window.__heroOK) return;
+  var fb = document.getElementById('fb');
+  var cv = document.getElementById('c3d');
+  if (fb) fb.style.display = 'block';
+  if (cv) cv.style.display = 'none';
+};
+window.__heroLive = function () {
+  window.__heroOK = true;
+  var fb = document.getElementById('fb');
+  var cv = document.getElementById('c3d');
+  if (fb) fb.style.display = 'none';
+  if (cv) cv.style.display = 'block';
+};
+setTimeout(function () { if (!window.__heroOK) window.__heroFail(); }, 7000);
+</script>
+<script type="module">
+import * as THREE from 'https://fastly.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+
+const stage = document.getElementById('stage');
+const canvas = document.getElementById('c3d');
+const hint = document.getElementById('hint');
+
+try {
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.08;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(33, 1, 0.1, 100);
+  camera.position.set(0, 0.2, 7.9);
+
+  // 自建影棚环境贴图：暖金主光 + 冷调补光 + 底部反光
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  const envCanvas = document.createElement('canvas');
+  envCanvas.width = 1024; envCanvas.height = 512;
+  const ex = envCanvas.getContext('2d');
+  const base = ex.createLinearGradient(0, 0, 0, 512);
+  base.addColorStop(0, '#1C1A18'); base.addColorStop(0.45, '#0B0B0D'); base.addColorStop(1, '#050506');
+  ex.fillStyle = base; ex.fillRect(0, 0, 1024, 512);
+  const r1 = ex.createRadialGradient(770, 140, 0, 770, 140, 270);
+  r1.addColorStop(0, 'rgba(255,228,184,1)'); r1.addColorStop(0.42, 'rgba(255,196,132,.42)'); r1.addColorStop(1, 'rgba(255,180,110,0)');
+  ex.fillStyle = r1; ex.fillRect(0, 0, 1024, 512);
+  const r2 = ex.createRadialGradient(230, 210, 0, 230, 210, 320);
+  r2.addColorStop(0, 'rgba(166,192,255,.55)'); r2.addColorStop(1, 'rgba(120,150,255,0)');
+  ex.fillStyle = r2; ex.fillRect(0, 0, 1024, 512);
+  const r3 = ex.createRadialGradient(520, 480, 0, 520, 480, 260);
+  r3.addColorStop(0, 'rgba(255,192,132,.32)'); r3.addColorStop(1, 'rgba(255,180,120,0)');
+  ex.fillStyle = r3; ex.fillRect(0, 0, 1024, 512);
+  const envTex = new THREE.CanvasTexture(envCanvas);
+  envTex.mapping = THREE.EquirectangularReflectionMapping;
+  envTex.colorSpace = THREE.SRGBColorSpace;
+  const envRT = pmrem.fromEquirectangular(envTex);
+  scene.environment = envRT.texture;
+
+  const group = new THREE.Group();
+  scene.add(group);
+
+  /* ---------- 材质 ---------- */
+  const gold = new THREE.MeshPhysicalMaterial({
+    color: 0xC7A164, metalness: 1, roughness: 0.26,
+    clearcoat: 0.9, clearcoatRoughness: 0.16, envMapIntensity: 1.25
+  });
+  const goldPolished = new THREE.MeshPhysicalMaterial({
+    color: 0xD9B87C, metalness: 1, roughness: 0.16,
+    clearcoat: 1, clearcoatRoughness: 0.08, envMapIntensity: 1.45
+  });
+  const goldDeep = new THREE.MeshPhysicalMaterial({
+    color: 0x86682F, metalness: 1, roughness: 0.44, envMapIntensity: 1.0
+  });
+  const ceramic = new THREE.MeshPhysicalMaterial({
+    color: 0x07070A, metalness: 0.25, roughness: 0.32,
+    clearcoat: 1, clearcoatRoughness: 0.06, envMapIntensity: 0.9
+  });
+  const glowMat = new THREE.MeshBasicMaterial({ color: 0xFFD9A0, transparent: true, opacity: 0.95 });
+
+  /* ---------- 链身：珠链 ---------- */
+  const curve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(-1.42, 1.92, -0.46),
+    new THREE.Vector3(-1.52, 1.32, -0.30),
+    new THREE.Vector3(-1.40, 0.72, -0.12),
+    new THREE.Vector3(-1.12, 0.22, 0.06),
+    new THREE.Vector3(-0.72, -0.06, 0.18),
+    new THREE.Vector3(-0.34, -0.22, 0.26),
+    new THREE.Vector3(0, -0.29, 0.30),
+    new THREE.Vector3(0.34, -0.22, 0.26),
+    new THREE.Vector3(0.72, -0.06, 0.18),
+    new THREE.Vector3(1.12, 0.22, 0.06),
+    new THREE.Vector3(1.40, 0.72, -0.12),
+    new THREE.Vector3(1.52, 1.32, -0.30),
+    new THREE.Vector3(1.42, 1.92, -0.46)
+  ], false, 'catmullrom', 0.5);
+
+  const BEADS = 132;
+  const beadGeo = new THREE.SphereGeometry(0.031, 10, 8);
+  const beads = new THREE.InstancedMesh(beadGeo, goldPolished, BEADS);
+  const dummy = new THREE.Object3D();
+  for (let i = 0; i < BEADS; i++) {
+    const t = i / (BEADS - 1);
+    const p = curve.getPointAt(t);
+    dummy.position.copy(p);
+    const s = 0.82 + Math.sin(i * 0.9) * 0.12;
+    dummy.scale.setScalar(s);
+    dummy.updateMatrix();
+    beads.setMatrixAt(i, dummy.matrix);
+  }
+  beads.instanceMatrix.needsUpdate = true;
+  group.add(beads);
+
+  /* ---------- 吊坠 ---------- */
+  const pendant = new THREE.Group();
+  pendant.position.set(0, -0.92, 0.30);
+  group.add(pendant);
+
+  // 主体（圆盘）
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(0.50, 0.50, 0.155, 96, 1, false), gold);
+  body.rotation.x = Math.PI / 2;
+  pendant.add(body);
+
+  // 外圈抛光边
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.515, 0.072, 22, 96), goldPolished);
+  rim.position.z = 0.006;
+  pendant.add(rim);
+
+  // 黑色陶瓷面
+  const face = new THREE.Mesh(new THREE.CircleGeometry(0.445, 96), ceramic);
+  face.position.z = 0.081;
+  pendant.add(face);
+
+  // 内圈金饰线
+  const innerRing = new THREE.Mesh(new THREE.TorusGeometry(0.362, 0.0095, 10, 120), goldPolished);
+  innerRing.position.z = 0.086;
+  pendant.add(innerRing);
+
+  // 发光环
+  const glowRing = new THREE.Mesh(new THREE.TorusGeometry(0.262, 0.0072, 10, 128), glowMat);
+  glowRing.position.z = 0.089;
+  pendant.add(glowRing);
+
+  // 中心光点
+  const core = new THREE.Mesh(new THREE.CircleGeometry(0.017, 24), glowMat);
+  core.position.z = 0.09;
+  pendant.add(core);
+
+  // 吊扣
+  const bail = new THREE.Mesh(new THREE.TorusGeometry(0.068, 0.0165, 10, 40), goldPolished);
+  bail.position.set(0, 0.545, 0);
+  pendant.add(bail);
+
+  // 背面细纹环
+  const backRing = new THREE.Mesh(new THREE.TorusGeometry(0.40, 0.014, 12, 96), goldDeep);
+  backRing.position.z = -0.083;
+  pendant.add(backRing);
+
+  /* ---------- 空气中的微尘 ---------- */
+  const pCount = 70;
+  const pPos = new Float32Array(pCount * 3);
+  for (let i = 0; i < pCount; i++) {
+    pPos[i * 3] = (Math.random() - 0.5) * 4.2;
+    pPos[i * 3 + 1] = (Math.random() - 0.5) * 4.6;
+    pPos[i * 3 + 2] = (Math.random() - 0.5) * 2.4 - 0.4;
+  }
+  const pGeo = new THREE.BufferGeometry();
+  pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+  const dust = new THREE.Points(pGeo, new THREE.PointsMaterial({
+    color: 0xEBD6A9, size: 0.017, transparent: true, opacity: 0.42,
+    sizeAttenuation: true, depthWrite: false
+  }));
+  scene.add(dust);
+
+  /* ---------- 灯光 ---------- */
+  const key = new THREE.DirectionalLight(0xFFF1DA, 2.4);
+  key.position.set(2.4, 4.0, 4.2);
+  scene.add(key);
+  const rimLight = new THREE.DirectionalLight(0x9FB6FF, 1.1);
+  rimLight.position.set(-4.2, 0.8, -2.4);
+  scene.add(rimLight);
+  const warm = new THREE.DirectionalLight(0xFFC98A, 0.9);
+  warm.position.set(-1.2, -2.4, 2.2);
+  scene.add(warm);
+
+  /* ---------- 尺寸 ---------- */
+  function resize() {
+    const r = stage.getBoundingClientRect();
+    const w = Math.max(r.width, 1);
+    const h = Math.max(r.height, 1);
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    if (w / h < 0.92) {
+      camera.position.z = 8.9;
+      group.scale.setScalar(0.80);
+    } else {
+      camera.position.z = 7.9;
+      group.scale.setScalar(1);
+    }
+    camera.updateProjectionMatrix();
+  }
+  resize();
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+  window.addEventListener('resize', resize);
+
+  /* ---------- 交互 ---------- */
+  let dragging = false, px = 0, py = 0;
+  let rotY = 0, rotX = 0, velY = 0, velX = 0;
+  let lastDrag = -9999, interacted = false;
+  let mx = 0, my = 0;
+
+  stage.addEventListener('pointerdown', (e) => {
+    dragging = true;
+    interacted = true;
+    px = e.clientX; py = e.clientY;
+    lastDrag = performance.now();
+    stage.classList.add('grabbing');
+    if (hint) hint.classList.add('hide');
+    try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  window.addEventListener('pointermove', (e) => {
+    if (dragging) {
+      const dx = e.clientX - px;
+      const dy = e.clientY - py;
+      px = e.clientX; py = e.clientY;
+      rotY += dx * 0.0085;
+      rotX = Math.max(-0.55, Math.min(0.55, rotX + dy * 0.006));
+      velY = dx * 0.0085;
+      velX = dy * 0.006;
+      lastDrag = performance.now();
+      e.preventDefault();
+    } else {
+      mx = e.clientX / window.innerWidth - 0.5;
+      my = e.clientY / window.innerHeight - 0.5;
+    }
+  }, { passive: false });
+  window.addEventListener('pointerup', () => {
+    if (!dragging) return;
+    dragging = false;
+    lastDrag = performance.now();
+    stage.classList.remove('grabbing');
+  });
+  window.addEventListener('pointercancel', () => { dragging = false; stage.classList.remove('grabbing'); });
+
+  /* ---------- 渲染 ---------- */
+  const clock = new THREE.Clock();
+  let okFlag = false;
+
+  function animate() {
+    requestAnimationFrame(animate);
+    const t = clock.getElapsedTime();
+
+    if (!interacted) {
+      rotY = Math.sin(t * 0.5) * 0.30;
+      rotX = Math.sin(t * 0.36) * 0.05;
+    } else if (!dragging) {
+      if (performance.now() - lastDrag < 1600) {
+        rotY += velY; rotX += velX;
+        velY *= 0.94; velX *= 0.94;
+      } else {
+        rotY += (0 - rotY) * 0.024;
+        rotX += (0 - rotX) * 0.024;
+      }
+    }
+
+    group.rotation.y = rotY;
+    group.rotation.x = rotX;
+    group.rotation.z = Math.sin(t * 0.42) * 0.016;
+    group.position.y = Math.sin(t * 0.72) * 0.045;
+
+    dust.rotation.y = t * 0.035;
+    dust.position.x = Math.sin(t * 0.28) * 0.10;
+
+    glowMat.opacity = 0.72 + Math.sin(t * 1.9) * 0.18;
+
+    camera.position.x += ((mx * 0.55) - camera.position.x) * 0.045;
+    camera.position.y += (((-my * 0.35) + 0.2) - camera.position.y) * 0.045;
+    camera.lookAt(0, 0.02, 0);
+
+    renderer.render(scene, camera);
+
+    if (!okFlag) { okFlag = true; window.__heroLive(); }
+  }
+  animate();
+} catch (err) {
+  console.error('[hero3d]', err);
+  window.__heroFail();
+}
+</script>
+
+<!-- ========== 通用交互 ========== -->
+<script>
+(function () {
+  /* 入场 */
+  var items = [].slice.call(document.querySelectorAll('.rv'));
+  items.forEach(function (el, i) { el.style.setProperty('--d', Math.min(i * 0.06, 0.5) + 's'); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+  setTimeout(function () { items.forEach(function (el) { el.classList.add('in'); }); }, 10000);
+
+  /* 不做清单划线 */
+  var nl = document.getElementById('nolist');
+  if (nl && 'IntersectionObserver' in window) {
+    var io2 = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          [].slice.call(nl.querySelectorAll('.no-item')).forEach(function (it, i) {
+            it.style.setProperty('--d', (0.15 + i * 0.07) + 's');
+          });
+          nl.classList.add('in'); io2.unobserve(nl);
+        }
+      });
+    }, { threshold: 0.2 });
+    io2.observe(nl);
+  } else if (nl) { nl.classList.add('in'); }
+
+  /* 进度条 */
+  var bar = document.getElementById('bar');
+  function prog() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? Math.min(1, window.scrollY / h) : 0;
+    if (bar) bar.style.width = (p * 100) + '%';
+  }
+  window.addEventListener('scroll', prog, { passive: true });
+  prog();
+})();
+</script>
+</body>
+</html>
