@@ -147,9 +147,18 @@ h1 .l2{display:block}
 }
 .stage .glow{
   position:absolute;left:50%;top:56%;width:66%;aspect-ratio:1;transform:translate(-50%,-50%);
-  background:radial-gradient(circle,rgba(201,169,106,.2),rgba(201,169,106,.05) 45%,transparent 70%);
-  filter:blur(6px);pointer-events:none;z-index:0;
+  background:radial-gradient(circle,var(--glowColor,rgba(201,169,106,.2)),rgba(201,169,106,.035) 45%,transparent 70%);
+  filter:blur(6px);pointer-events:none;z-index:0;transition:background .6s ease;
 }
+.styles{position:absolute;left:0;top:3%;z-index:7;display:flex;gap:6px;flex-wrap:wrap;max-width:82%}
+.sw{display:flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid rgba(201,169,106,.18);background:rgba(9,9,12,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;font-family:var(--sans);font-size:10px;letter-spacing:.08em;color:rgba(244,241,234,.58);transition:all .3s;line-height:1}
+.sw:hover{color:var(--gold-lt);border-color:rgba(201,169,106,.45)}
+.sw.on{color:#F7F2E6;border-color:rgba(201,169,106,.66);background:rgba(201,169,106,.14);box-shadow:0 0 0 1px rgba(201,169,106,.1) inset}
+.sw .dot{width:9px;height:9px;border-radius:50%;display:block;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.12) inset}
+.sw .d1{background:linear-gradient(135deg,#F3E2B8,#A8874F)}
+.sw .d2{background:linear-gradient(135deg,#55585F,#111216)}
+.sw .d3{background:linear-gradient(135deg,#FFFFFF,#B6BFCC)}
+.sw .d4{background:linear-gradient(135deg,#F4D0BF,#A76F5C)}
 .hero-fallback{
   position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2;
   display:none;opacity:.92;
@@ -257,7 +266,7 @@ h1 .l2{display:block}
 .note-line{margin-top:clamp(24px,3vw,38px);font-size:12.5px;letter-spacing:.04em;color:var(--muted-2);display:flex;gap:10px;align-items:center}
 .note-line .dotline{width:26px;height:1px;background:var(--gold-dk);flex:none}
 
-/* ========== 相对论 ========== */
+/* ========== 三种参照系 ========== */
 .formula{
   border-top:1px solid var(--line);border-bottom:1px solid var(--line);
   padding:clamp(34px,5vw,62px) 0;text-align:center;
@@ -457,7 +466,7 @@ h1 .l2{display:block}
     <nav class="nav-links">
       <a href="#no">不做清单</a>
       <a href="#three">三件事</a>
-      <a href="#theory">相对论</a>
+      <a href="#theory">估值逻辑</a>
       <a href="#domain">域名</a>
       <a href="#ask">融资</a>
     </nav>
@@ -485,7 +494,7 @@ h1 .l2{display:block}
       </div>
       <div class="hero-actions">
         <a class="btn solid" href="#no"><span>看我们的不做清单</span><span class="ar">→</span></a>
-        <a class="btn" href="#theory"><span>看相对论</span><span class="ar">↗</span></a>
+        <a class="btn" href="#theory"><span>为什么不止 3 亿</span><span class="ar">↗</span></a>
       </div>
     </div>
 
@@ -494,6 +503,12 @@ h1 .l2{display:block}
       <div class="halo"></div>
       <canvas id="c3d"></canvas>
       <img class="hero-fallback" id="fb" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W8zdbYC0yonKOaxZ6NlcbLkvnVg" alt="AI 项链 · 香槟金吊坠与黑色陶瓷面">
+      <div class="styles" id="styles" role="group" aria-label="项链样式">
+        <button class="sw on" data-s="champagne" type="button" aria-label="香槟金"><i class="dot d1"></i><span>香槟金</span></button>
+        <button class="sw" data-s="onyx" type="button" aria-label="曜黑"><i class="dot d2"></i><span>曜黑</span></button>
+        <button class="sw" data-s="platinum" type="button" aria-label="铂金"><i class="dot d3"></i><span>铂金</span></button>
+        <button class="sw" data-s="rose" type="button" aria-label="玫瑰金"><i class="dot d4"></i><span>玫瑰金</span></button>
+      </div>
       <div class="badge360">360°</div>
       <div class="hint" id="hint"><span class="dot"></span><span>拖动旋转 · 一条项链的两个视角</span></div>
     </div>
@@ -501,7 +516,7 @@ h1 .l2{display:block}
   <div class="scroll-cue"><span class="tx">往下 90 秒</span><span class="ln"></span></div>
 </section>
 
-<!-- ========== 金句带 ========== -->
+<!-- ========== 语句带 ========== -->
 <div class="marq" aria-hidden="true">
   <div class="marq-track">
     <div class="marq-seq">
@@ -530,7 +545,7 @@ h1 .l2{display:block}
   <span class="sec-num">00</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>The 90 Seconds</span></div>
+      <div class="eyebrow"><span>90 秒</span></div>
       <h2>如果只看 90 秒，<br>请看这四行。</h2>
       <p class="lead">评委的时间比投资人的钱更贵。所以我们把整份 BP 压缩成四句话——它们成立，其余才成立。</p>
     </div>
@@ -549,7 +564,7 @@ h1 .l2{display:block}
   <span class="sec-num">01</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Pre-empted Objections</span></div>
+      <div class="eyebrow"><span>六个问题</span></div>
       <h2>投资人一定会问的六句话，<br>我们先答。</h2>
       <p class="lead">路演最贵的不是被问倒，是把同一个问题回答六遍还没答到点上。所以这六问，我们提前放在第一页。</p>
     </div>
@@ -569,7 +584,7 @@ h1 .l2{display:block}
   <span class="sec-num">02</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Negative List</span></div>
+      <div class="eyebrow"><span>我们不做的事</span></div>
       <h2>我们的「不做清单」，<br>比「要做的事」更长。</h2>
       <p class="lead">下面这些能力，友商已经做完、做透、做成了白菜价。我们一个都不碰——不是不会，是不值得。评委最容易记住的，往往是一家公司敢放弃什么。</p>
     </div>
@@ -599,7 +614,7 @@ h1 .l2{display:block}
   <span class="sec-num">03</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Only Three Things</span></div>
+      <div class="eyebrow"><span>只做三件事</span></div>
       <h2>一条项链，<br>只做三件事。</h2>
       <p class="lead">记、找、送。三个动作构成一个闭环：按下是输入，召回是输出，送人是分发。别的都不做。</p>
     </div>
@@ -630,12 +645,12 @@ h1 .l2{display:block}
   </div>
 </section>
 
-<!-- ========== 04 · 相对论 ========== -->
+<!-- ========== 04 · 参照系 ========== -->
 <section class="sec" id="theory">
   <span class="sec-num">04</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Theory of Relativity</span></div>
+      <div class="eyebrow"><span>三种参照系</span></div>
       <h2>同一个产品，<br>三种参照系，三个天花板。</h2>
       <p class="lead">投资人真正在问的不是"这东西好不好"，而是"你把它放在哪个货架上"。参照系选错，再努力也是小生意。</p>
     </div>
@@ -670,7 +685,7 @@ h1 .l2{display:block}
         <div class="rc"><span class="k">天花板</span><span class="v">不封顶</span></div>
       </div>
     </div>
-    <div class="note-line rv"><span class="dotline"></span><span>相对论第一课：价值没有绝对值，只有参照系。</span></div>
+    <div class="note-line rv"><span class="dotline"></span><span>价值没有绝对值，只有参照系。</span></div>
   </div>
 </section>
 
@@ -679,7 +694,7 @@ h1 .l2{display:block}
   <span class="sec-num">05</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Domain as Deed</span></div>
+      <div class="eyebrow"><span>品类域名</span></div>
       <h2>AiXiangLian.com 不是网址，<br>是品类的地契。</h2>
     </div>
     <div class="deed-wrap rv">
@@ -713,7 +728,7 @@ h1 .l2{display:block}
   <span class="sec-num">06</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Unit Economics</span></div>
+      <div class="eyebrow"><span>一台的账</span></div>
       <h2>硬件不赚钱，<br>关系才赚钱。</h2>
       <p class="lead">把硬件毛利让给用户，是换取"关系账户"开户费的代价。真正的生意，从第二年开始。</p>
     </div>
@@ -739,7 +754,7 @@ h1 .l2{display:block}
   <span class="sec-num">07</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Moat</span></div>
+      <div class="eyebrow"><span>壁垒</span></div>
       <h2>四层壁垒，<br>前三层抄不走。</h2>
     </div>
     <div class="moat rv">
@@ -791,7 +806,7 @@ h1 .l2{display:block}
   <span class="sec-num">09</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>Red Team</span></div>
+      <div class="eyebrow"><span>最坏的情况</span></div>
       <h2>如果我们错了，<br>会怎么错。</h2>
       <p class="lead">一个只会在顺境里成立的模型，不叫模型，叫愿望。所以我们先替对手把自己拆一遍。</p>
     </div>
@@ -809,7 +824,7 @@ h1 .l2{display:block}
   <span class="sec-num">10</span>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="eyebrow"><span>The Ask</span></div>
+      <div class="eyebrow"><span>融资</span></div>
       <h2>我们要的不是钱，<br>是 12 个月。</h2>
     </div>
     <div class="ask rv">
@@ -948,6 +963,42 @@ try {
   });
   const glowMat = new THREE.MeshBasicMaterial({ color: 0xFFD9A0, transparent: true, opacity: 0.95 });
 
+  /* ---------- 四种样式：一键切换 ---------- */
+  const PALETTES = {
+    champagne: { body: [0xC7A164, 1, 0.26], metal: [0xD9B87C, 1, 0.16], face: [0x07070A, 0.25, 0.32], glow: 0xFFD9A0, css: 'rgba(201,169,106,.20)' },
+    onyx:      { body: [0x212329, 0.90, 0.36], metal: [0x3B3E45, 0.96, 0.24], face: [0xE2BE80, 0.98, 0.16], glow: 0xFFD9A0, css: 'rgba(200,190,170,.15)' },
+    platinum:  { body: [0xD5D9DF, 1, 0.20], metal: [0xEDF0F4, 1, 0.13], face: [0x0A0A0C, 0.25, 0.32], glow: 0xDCE9FF, css: 'rgba(196,210,238,.17)' },
+    rose:      { body: [0xD19E8A, 1, 0.30], metal: [0xE9C3B0, 1, 0.20], face: [0x100D0C, 0.30, 0.30], glow: 0xFFD3C2, css: 'rgba(226,160,140,.17)' }
+  };
+  const stageEl = document.getElementById('stage');
+  const stylesEl = document.getElementById('styles');
+  const tgt = { body: new THREE.Color(0xC7A164), metal: new THREE.Color(0xD9B87C), face: new THREE.Color(0x07070A), glow: new THREE.Color(0xFFD9A0), bm: 1, br: 0.26, mm: 1, mr: 0.16, fm: 0.25, fr: 0.32 };
+  const cur = { body: tgt.body.clone(), metal: tgt.metal.clone(), face: tgt.face.clone(), glow: tgt.glow.clone() };
+
+  function applyStyle(name) {
+    const p = PALETTES[name];
+    if (!p) return;
+    tgt.body.setHex(p.body[0]); tgt.bm = p.body[1]; tgt.br = p.body[2];
+    tgt.metal.setHex(p.metal[0]); tgt.mm = p.metal[1]; tgt.mr = p.metal[2];
+    tgt.face.setHex(p.face[0]); tgt.fm = p.face[1]; tgt.fr = p.face[2];
+    tgt.glow.setHex(p.glow);
+    if (stageEl) stageEl.style.setProperty('--glowColor', p.css);
+    if (stylesEl) {
+      const bs = stylesEl.querySelectorAll('.sw');
+      for (let i = 0; i < bs.length; i++) bs[i].classList.toggle('on', bs[i].getAttribute('data-s') === name);
+    }
+  }
+
+  if (stylesEl) {
+    stylesEl.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+    stylesEl.addEventListener('click', function (e) {
+      const el = e.target;
+      const btn = el && el.closest ? el.closest('.sw') : null;
+      if (btn) applyStyle(btn.getAttribute('data-s'));
+    });
+  }
+  applyStyle('champagne');
+
   /* ---------- 链身：珠链 ---------- */
   const curve = new THREE.CatmullRomCurve3([
     new THREE.Vector3(-1.42, 1.92, -0.46),
@@ -965,21 +1016,36 @@ try {
     new THREE.Vector3(1.42, 1.92, -0.46)
   ], false, 'catmullrom', 0.5);
 
-  const BEADS = 132;
+  const BEADS = 140;
+  const SEGS = 28;
+  const PER = BEADS / SEGS;
   const beadGeo = new THREE.SphereGeometry(0.031, 10, 8);
-  const beads = new THREE.InstancedMesh(beadGeo, goldPolished, BEADS);
   const dummy = new THREE.Object3D();
-  for (let i = 0; i < BEADS; i++) {
-    const t = i / (BEADS - 1);
-    const p = curve.getPointAt(t);
-    dummy.position.copy(p);
-    const s = 0.82 + Math.sin(i * 0.9) * 0.12;
-    dummy.scale.setScalar(s);
-    dummy.updateMatrix();
-    beads.setMatrixAt(i, dummy.matrix);
+  const chainMats = [];
+  const chainGroup = new THREE.Group();
+  for (let s = 0; s < SEGS; s++) {
+    const mat = goldPolished.clone();
+    mat.transparent = true;
+    const mid = (s + 0.5) / SEGS;
+    const edge = Math.min(mid, 1 - mid);
+    const k = Math.min(1, edge / 0.155);
+    mat.opacity = 0.03 + 0.97 * Math.pow(k, 1.35);
+    chainMats.push(mat);
+    const mesh = new THREE.InstancedMesh(beadGeo, mat, PER);
+    for (let j = 0; j < PER; j++) {
+      const i = s * PER + j;
+      const t = i / (BEADS - 1);
+      const p = curve.getPointAt(t);
+      dummy.position.copy(p);
+      const taper = 0.55 + 0.45 * Math.pow(Math.min(1, Math.min(t, 1 - t) / 0.17), 0.75);
+      dummy.scale.setScalar((0.82 + Math.sin(i * 0.9) * 0.12) * taper);
+      dummy.updateMatrix();
+      mesh.setMatrixAt(j, dummy.matrix);
+    }
+    mesh.instanceMatrix.needsUpdate = true;
+    chainGroup.add(mesh);
   }
-  beads.instanceMatrix.needsUpdate = true;
-  group.add(beads);
+  group.add(chainGroup);
 
   /* ---------- 吊坠 ---------- */
   const pendant = new THREE.Group();
@@ -1137,6 +1203,19 @@ try {
     group.rotation.x = rotX;
     group.rotation.z = Math.sin(t * 0.42) * 0.016;
     group.position.y = Math.sin(t * 0.72) * 0.045;
+
+    // 样式缓动
+    cur.body.lerp(tgt.body, 0.12); gold.color.copy(cur.body);
+    cur.metal.lerp(tgt.metal, 0.12); goldPolished.color.copy(cur.metal);
+    cur.face.lerp(tgt.face, 0.12); ceramic.color.copy(cur.face);
+    cur.glow.lerp(tgt.glow, 0.12); glowMat.color.copy(cur.glow);
+    gold.metalness += (tgt.bm - gold.metalness) * 0.12;
+    gold.roughness += (tgt.br - gold.roughness) * 0.12;
+    goldPolished.metalness += (tgt.mm - goldPolished.metalness) * 0.12;
+    goldPolished.roughness += (tgt.mr - goldPolished.roughness) * 0.12;
+    ceramic.metalness += (tgt.fm - ceramic.metalness) * 0.12;
+    ceramic.roughness += (tgt.fr - ceramic.roughness) * 0.12;
+    for (let i = 0; i < chainMats.length; i++) chainMats[i].color.copy(cur.metal);
 
     dust.rotation.y = t * 0.035;
     dust.position.x = Math.sin(t * 0.28) * 0.10;
